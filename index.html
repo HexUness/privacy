@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - RED MAROC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6650a4;
+            /* Purple40 from Color.kt */
+            --primary-gradient: linear-gradient(135deg, #6650a4 0%, #3e2b7a 100%);
+            --secondary-color: #625b71;
+            /* PurpleGrey40 */
+            --background-color: #fdfbff;
+            /* Material 3 Surface */
+            --surface-color: #ffffff;
+            --text-color: #1c1b1f;
+            --text-secondary: #49454f;
+            --border-radius: 24px;
+            --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header-bg {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 80px 20px 100px;
+            text-align: center;
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 10px 30px rgba(102, 80, 164, 0.2);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            margin-top: 16px;
+            font-size: 1.25rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        .content-wrapper {
+            margin-top: -60px;
+            padding-bottom: 60px;
+        }
+
+        .card {
+            background-color: var(--surface-color);
+            border-radius: var(--border-radius);
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 16px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background-color: var(--primary-color);
+            margin-right: 12px;
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: var(--text-secondary);
+            white-space: pre-line;
+            font-size: 1.05rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            margin-top: 40px;
+        }
+
+        .contact-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            background-color: rgba(102, 80, 164, 0.05);
+            padding: 2px 6px;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+
+        .contact-link:hover {
+            background-color: rgba(102, 80, 164, 0.15);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .header-bg {
+                padding: 60px 20px 80px;
+            }
+
+            .card {
+                padding: 24px;
+                border-radius: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header-bg">
+        <div class="container">
+            <h1>Politique de Confidentialité</h1>
+            <div class="subtitle">Application RED MAROC</div>
+        </div>
+    </div>
+
+    <div class="container content-wrapper">
+
+        <div class="card">
+            <h2>1. Collecte des Données</h2>
+            <p>L'application RED MAROC ne collecte aucune donnée personnelle vous concernant.
+
+                Nous ne demandons pas d'inscription, nous ne collectons pas votre nom, votre adresse e-mail, votre
+                numéro de téléphone ou votre localisation.</p>
+        </div>
+
+        <div class="card">
+            <h2>2. Informations Techniques</h2>
+            <p>L'application fonctionne localement sur votre appareil. Les informations consultées restent sur votre
+                appareil et ne sont pas transmises à des serveurs externes par nos soins.
+
+                L'application peut utiliser les services de base d'Android pour son bon fonctionnement, mais sans
+                collecte de données identifiables par le développeur.</p>
+        </div>
+
+        <div class="card">
+            <h2>3. Utilisation des Informations</h2>
+            <p>L'objectif unique de l'application est de fournir des informations éducatives sur les régimes douaniers
+                marocains.
+
+                Aucune information sur votre utilisation de l'application n'est analysée à des fins commerciales ou
+                publicitaires.</p>
+        </div>
+
+        <div class="card">
+            <h2>4. Permissions de l'Appareil</h2>
+            <p>L'application ne requiert aucune permission sensible (accès aux contacts, appareil photo, fichiers, etc.)
+                pour fonctionner.</p>
+        </div>
+
+        <div class="card">
+            <h2>5. Services Tiers</h2>
+            <p>L'application est distribuée via le Google Play Store. Google peut collecter certaines données
+                statistiques anonymes concernant les installations et les crashs de l'application pour nous aider à
+                améliorer sa stabilité technique. Ces données sont gérées conformément à la politique de confidentialité
+                de Google.</p>
+        </div>
+
+        <div class="card">
+            <h2>6. Contact</h2>
+            <p>Pour toute question concernant cette politique de confidentialité, vous pouvez nous contacter à l'adresse
+                suivante : <a href="mailto:admin@coupontell.com" class="contact-link">admin@coupontell.com</a> ou via
+                les canaux officiels de support du Store.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 RED MAROC. Tous droits réservés.</p>
+        <p>Dernière mise à jour : Février 2026</p>
+    </footer>
+
+</body>
+
+</html>
